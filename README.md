@@ -5,7 +5,7 @@ Move the mouse towards a node, its submenu steps out, click. Or use the keyboard
 
 All commands live in a plain text file (`menu.txt`), so you can make the menu your own without touching any code.
 
-
+[Deutsche Anleitung](README.de.md)
 
 <!-- Add a screenshot or GIF here, e.g. docs/preview.png -->
 

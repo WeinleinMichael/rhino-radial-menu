@@ -1,0 +1,94 @@
+# ==============================================================
+#  RADIAL MENU for Rhino  -  menu.txt
+#  Edit this file, save, open the menu again. No restart needed.
+#  Datei bearbeiten, speichern, Menue neu oeffnen. Kein Neustart.
+# ==============================================================
+#
+#  Lines starting with # are comments.
+#
+#  MAIN NODE (on the ring) with a submenu:
+#      [A] English name | German subtitle | #color
+#
+#  SUBMENU ENTRY (belongs to the node above it):
+#      - English name | German subtitle | _RhinoCommand
+#
+#  MAIN NODE that runs a command directly (no submenu):
+#      [F] English name | German subtitle | #color | _RhinoCommand
+#
+#  - The letter in [ ] is the keyboard key for the node.
+#  - Submenu keys are assigned automatically: W A S D Q E R
+#    (first entry = W, second = A, ...). More than 7 entries
+#    still work, but only with the mouse.
+#  - German subtitle and #color are optional.
+#  - The command is anything you could type into Rhino's
+#    command line, including macros:  _-SetView _World _Top
+#    Use the underscore (_Line) so it works in every Rhino language.
+#  - Order on the ring: first node at the top, then clockwise.
+#
+# --------------------------------------------------------------
+#  SETTINGS  (optional, delete a line to use the default)
+# --------------------------------------------------------------
+radius = 95             # ring size in px
+stagger = 14            # how far the submenu bars step sideways
+labels = on             # names next to the ring nodes
+animate = on            # submenu slides in
+backplate = off         # light disc behind the ring
+backplate_alpha = 238   # disc opacity 0-255
+auto_flip = on          # submenu flips side if it does not fit on screen
+click_trigger = on      # Cmd+Shift+Click (Mac) / Ctrl+Shift+Click (Win) opens the menu
+sub_keys = WASDQER      # keys for submenu entries, in order
+
+# --------------------------------------------------------------
+#  MENU
+# --------------------------------------------------------------
+
+[A] Analysis | Analyse | #8ab6ff
+    - Zebra | Zebra | _Zebra
+    - Environment Map | Umgebungs-Map | _EMap
+    - Curvature Graph | Krümmungsgraph | _CurvatureGraph
+    - Draft Angle | Entformungsschräge | _DraftAngleAnalysis
+
+[C] Curve | Kurve | #c6ef3b
+    - Control Point Curve | Kontrollpunktkurve | _Curve
+    - Match Curve | Kurve anpassen | _MatchCrv
+    - Adjustable Curve Blend | Anpassbare Kurvenüberblendung | _BlendCrv
+    - Project to Surface | Auf Fläche projizieren | _Project
+    - Rebuild | Neu aufbauen | _Rebuild
+    - Duplicate Border | Rand duplizieren | _DupBorder
+    - Extract Isocurve | Isokurve extrahieren | _ExtractIsoCurve
+
+[T] Trim | Trimmen | #ff5a3c
+    - Trim | Trimmen | _Trim
+    - Untrim | Trimmung aufheben | _Untrim
+    - Split | Teilen | _Split
+
+[B] Build | Flächen erstellen | #57c26a
+    - Loft | Loft | _Loft
+    - Sweep 2 Rails | Extrusion entlang 2 Leitkurven | _Sweep2
+    - Network Surface | Fläche aus Kurvennetz | _NetworkSrf
+    - Extrude Curve | Kurve extrudieren | _ExtrudeCrv
+    - Edge Surface | Fläche aus 2, 3 oder 4 Randkurven | _EdgeSrf
+
+[D] Dimension | Bemaßen | #e170d6
+    - Dimension | Bemaßung | _Dim
+    - Text | Text | _Text
+
+[H] Visibility | Sichtbarkeit | #8fded2
+    - Hide | Ausblenden | _Hide
+    - Show | Anzeigen | _Show
+    - Show Selected | Ausgewählte anzeigen | _ShowSelected
+    - Swap Hidden | Ausgeblendete und sichtbare tauschen | _HideSwap
+
+[P] Clipping Plane | Schnittebene | #ff8a2b | _ClippingPlane
+
+[F] Flip | Richtung umkehren | #cfcfc9 | _Flip
+
+[S] Show Edges | Kanten anzeigen | #b6a4ff | _ShowEdges
+
+[E] Edit | Bearbeiten | #ffe14a
+    - Move | Verschieben | _Move
+    - Join | Verbinden | _Join
+    - Explode | Zerlegen | _Explode
+    - Group | Gruppieren | _Group
+    - Ungroup | Gruppe auflösen | _Ungroup
+    - Mirror | Spiegeln | _Mirror
