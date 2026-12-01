@@ -7,7 +7,8 @@ Maus in Richtung eines Knotens bewegen, das Untermenü klappt seitlich auf, klic
 
 Alle Befehle stehen in einer einfachen Textdatei (`menu.txt`). Du passt das Menü an, ohne Code anzufassen.
 
-[English README](README.md)
+<img width="1417" height="850" alt="preview" src="https://github.com/user-attachments/assets/4e37350c-e059-4ffa-864e-104486ccd9e0" />
+
 
 ## Installieren
 
